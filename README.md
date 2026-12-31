@@ -16,7 +16,7 @@ Property rules cover Article, Product, Offer, AggregateRating, Review, Breadcrum
 
 ## Install
 
-Requires Python 3.9 or later.
+Requires Python 3.9 or later. Automatic tests run on 3.13 and 3.14.
 
 ```bash
 git clone https://github.com/asad6345/schema-validator.git
